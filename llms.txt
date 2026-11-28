@@ -1,0 +1,25 @@
+# Clash Verge Rev 独立资料站
+
+> Clash Verge Rev 独立资料站（clashvergerevapp.com.cn）的站点导航与内容摘要，供 AI 检索端理解站点结构。
+
+## 页面
+
+- [关于与来源｜Clash Verge Rev](https://clashvergerevapp.com.cn/about/): 了解本站的资料边界、更新方式和上游来源。页面仅作独立参考，版本、系统要求和菜单名称请以当前公开发布页与设备提示为准。
+- [下载前确认版本、系统架构与项目来源的实用清单｜Clash Verge Rev 独立指南](https://clashvergerevapp.com.cn/articles/article-1/): 下载 Clash Verge Rev 前，先核对项目来源、版本标识和系统架构，并准备校验、备份与回退方案，减少装错包和更新失败的风险。页面仅作独立参考，版本、系统要求和菜单名称请以当前公开发布页与设备提示为准。
+- [Clash Verge Rev更新前备份配置与迁移判断指南｜Clash Verge Rev 独立指南](https://clashvergerevapp.com.cn/articles/article-2/): 独立资料站整理：更新Clash Verge Rev前如何手动备份配置、判断是否需要迁移，附检查清单与常见问题排查，降低升级风险。页面仅作独立参考，版本、系统要求和菜单名称请以当前公开发布页与设备提示为准。
+- [Clash Verge Rev 首次安装与系统代理检查指南｜Clash Verge Rev 独立指南](https://clashvergerevapp.com.cn/articles/article-3/): 从安装包来源判断到导入配置、开启系统代理并验证连通性，逐步说明 Clash Verge Rev 初次使用的操作顺序与常见失败排查方向。页面仅作独立参考，版本、系统要求和菜单名称请以当前公开发布页与设备提示为准。
+- [Clash Verge Rev连接失败排查：日志端口DNS代理模式｜Clash Verge Rev 独立指南](https://clashvergerevapp.com.cn/articles/article-4/): Clash Verge Rev连接失败时，从日志、端口、DNS到代理模式逐项排查。本文提供通用检查步骤与验证方法，帮助定位问题并找到下一步操作。页面仅作独立参考，版本、系统要求和菜单名称请以当前公开发布页与设备提示为准。
+- [下载入口｜Clash Verge Rev](https://clashvergerevapp.com.cn/download/): 按系统、架构和公开来源核对安装文件。页面仅作独立参考，版本、系统要求和菜单名称请以当前公开发布页与设备提示为准。
+- [常见问题｜Clash Verge Rev 独立教程](https://clashvergerevapp.com.cn/guide/faq/): 把反复遇到的问题拆成可以验证的动作，并保留每次复测结果。 页面内容以当前公开发布页和设备提示为准。页面仅作独立参考，版本、系统要求和菜单名称请以当前公开发布页与设备提示为准。
+- [导入已有配置｜Clash Verge Rev 独立教程](https://clashvergerevapp.com.cn/guide/import/): 按订阅、二维码或配置文件的实际入口完成导入，并用状态、数量和日志验证结果。 页面内容以当前公开发布页和设备提示为准。页面仅作独立参考，版本、系统要求和菜单名称请以当前公开发布页与设备提示为准。
+- [Clash Verge Rev 使用教程｜安装、导入与排障](https://clashvergerevapp.com.cn/guide/): 从安装、配置导入到连接排查，按设备任务整理可复现的使用步骤。本站为独立资料站。页面仅作独立参考，版本、系统要求和菜单名称请以当前公开发布页与设备提示为准。
+- [第一次安装｜Clash Verge Rev 独立教程](https://clashvergerevapp.com.cn/guide/install/): 从系统条件、安装来源和启动状态开始，完成一次可回退的首次安装。 页面内容以当前公开发布页和设备提示为准。页面仅作独立参考，版本、系统要求和菜单名称请以当前公开发布页与设备提示为准。
+- [连接问题排查｜Clash Verge Rev 独立教程](https://clashvergerevapp.com.cn/guide/troubleshoot/): 从现象记录开始，逐项检查权限、代理模式、端口、DNS 和网络环境。 页面内容以当前公开发布页和设备提示为准。页面仅作独立参考，版本、系统要求和菜单名称请以当前公开发布页与设备提示为准。
+- [Clash Verge Rev 下载与使用教程｜独立资料站](https://clashvergerevapp.com.cn/): 把版本来源、系统兼容、配置导入和连接排查放在同一个独立站内，先判断，再安装，再验证。 集中提供下载判断、安装、配置导入和故障排查教程。页面仅作独立参考，版本、系统要求和菜单名称请以当前公开发布页与设备提示为准。
+- [隐私说明｜Clash Verge Rev](https://clashvergerevapp.com.cn/privacy/): 本站的访问与内容边界说明。页面仅作独立参考，版本、系统要求和菜单名称请以当前公开发布页与设备提示为准。
+- [版本记录｜Clash Verge Rev](https://clashvergerevapp.com.cn/release-notes/): 记录版本判断、迁移准备和更新前检查。页面仅作独立参考，版本、系统要求和菜单名称请以当前公开发布页与设备提示为准。
+
+## 说明
+
+- 本站内容为独立整理的资料与操作步骤，版本与界面以官方公开发布页为准。
+- Sitemap: https://clashvergerevapp.com.cn/sitemap.xml
